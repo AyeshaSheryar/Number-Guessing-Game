@@ -1,0 +1,91 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background */
+body {
+    background: #0e0e0e; /* Soft black */
+    font-family: "Poppins", sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Game Box */
+.game-container {
+    background: #1a1a1a;   /* dark gray-black */
+    padding: 30px 25px;
+    width: 350px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #2f4f2f; /* subtle green border */
+}
+
+/* Title */
+.game-container h1 {
+    color: #6ee76e;  /* soft green */
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* Instruction */
+#instruction {
+    color: #9fdc9f; /* lighter green */
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+/* Input Field */
+#guessInput {
+    width: 90%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #3b6b3b;  /* soft green border */
+    background: #0f0f0f;
+    color: #d9ffd9; /* soft readable green */
+    outline: none;
+    margin-bottom: 15px;
+}
+
+#guessInput::placeholder {
+    color: #6e8f6e;
+}
+
+/* Buttons */
+button {
+    width: 90%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: none;
+    background: #2e7d32; /* decent green */
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+    margin-top: 10px;
+}
+
+/* Subtle hover */
+button:hover {
+    background: #379c3c; /* slightly lighter */
+}
+
+/* Disabled button */
+button:disabled {
+    background: #555;
+    cursor: not-allowed;
+}
+
+/* Result text */
+#result {
+    margin-top: 15px;
+    font-size: 17px;
+    color: #8ae98a; /* soft light green */
+}
+
+   
